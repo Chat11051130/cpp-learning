@@ -1,0 +1,15 @@
+build/
+cmake-build-*/
+out/
+.cache/
+.idea/
+.vs/
+*.user
+*.obj
+*.o
+*.exe
+*.ilk
+*.pdb
+*.log
+chapter17_sample.txt
+file_io_lab.txt
