@@ -1,0 +1,56 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 25,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "clion-msvc-debug",
+      "displayName": "CLion MSVC Debug",
+      "description": "Use this preset from CLion with the Visual Studio/MSVC toolchain. CLion should provide or configure the Ninja build tool.",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/out/build/${presetName}",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug"
+      }
+    },
+    {
+      "name": "clion-msvc-release",
+      "displayName": "CLion MSVC Release",
+      "description": "Use this preset from CLion with the Visual Studio/MSVC toolchain. CLion should provide or configure the Ninja build tool.",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/out/build/${presetName}",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "clion-msvc-debug",
+      "configurePreset": "clion-msvc-debug"
+    },
+    {
+      "name": "clion-msvc-release",
+      "configurePreset": "clion-msvc-release"
+    }
+  ],
+  "testPresets": [
+    {
+      "name": "clion-msvc-debug",
+      "configurePreset": "clion-msvc-debug",
+      "output": {
+        "outputOnFailure": true
+      }
+    },
+    {
+      "name": "clion-msvc-release",
+      "configurePreset": "clion-msvc-release",
+      "output": {
+        "outputOnFailure": true
+      }
+    }
+  ]
+}

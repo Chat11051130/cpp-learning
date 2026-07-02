@@ -1,15 +1,40 @@
+# CMake build directories
 build/
 cmake-build-*/
 out/
 .cache/
-.idea/
+
+# Visual Studio / MSVC generated files
 .vs/
+x64/
+x86/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
 *.user
 *.obj
 *.o
-*.exe
-*.ilk
 *.pdb
+*.ilk
+*.idb
+*.exe
+*.lib
+*.dll
+*.exp
 *.log
+*.tmp
+
+# CLion / JetBrains generated workspace files
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/shelf/
+.idea/httpRequests/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated exercise output
 chapter17_sample.txt
 file_io_lab.txt

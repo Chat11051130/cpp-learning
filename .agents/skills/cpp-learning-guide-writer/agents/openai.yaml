@@ -1,0 +1,4 @@
+interface:
+  display_name: "C++ Learning Guide Writer"
+  short_description: "Write mechanism-first C++ learning guides"
+  default_prompt: "Use $cpp-learning-guide-writer to create a mechanism-first modern C++ Markdown chapter guide."

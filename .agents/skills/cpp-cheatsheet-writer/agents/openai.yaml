@@ -1,0 +1,4 @@
+interface:
+  display_name: "C++ Cheatsheet Writer"
+  short_description: "Write concise standalone C++ cheatsheets"
+  default_prompt: "Use $cpp-cheatsheet-writer to create a concise standalone modern C++ cheatsheet."
