@@ -1,6 +1,8 @@
-# C++ 第 N 章：具体章节名称
+# C++ Chapter N: Concrete Chapter Name
 
-生成实际章节时，替换章节编号、名称、路径、术语、代码和所有占位内容。目录、H1、代码定位索引、真实文件路径和最终文件清单必须一致。
+Replace the chapter number, title, paths, terminology, code, commands, outputs, and placeholder text before using this template. Keep the H1, table of contents, code artifact index, real file paths, title bars, and artifact matrix consistent.
+
+Use real file paths only when the matching project structure is shown and verified. Use `Snippet:` or `Template:` for conceptual examples.
 
 <style>
 .macos-code-window {
@@ -54,70 +56,86 @@
 }
 </style>
 
-## 目录
+## Table of Contents
 
-- [0. 文件定位](#0-文件定位)
-- [1. 为什么要学习本章](#1-为什么要学习本章)
-- [2. 前置概念](#2-前置概念)
-- [3. 学习目标](#3-学习目标)
-- [4. 推荐学习顺序](#4-推荐学习顺序)
-- [5. 核心术语表](#5-核心术语表)
-- [6. 底层模型](#6-底层模型)
-- [7. 推荐目录结构](#7-推荐目录结构)
-- [8. 编译与运行方式](#8-编译与运行方式)
-- [9. 分节教学与练习](#9-分节教学与练习)
-  - [9.1 第一个核心机制](#section-9-1)
-  - [9.2 第二个核心机制](#section-9-2)
-- [10. API、语法与工具索引](#10-api语法与工具索引)
-- [11. 常见错误表](#11-常见错误表)
-- [12. 最终小项目](#12-最终小项目)
-  - [项目目标](#项目目标)
-  - [项目结构](#项目结构)
-  - [完整代码](#完整代码)
-  - [运行与验证](#运行与验证)
-- [13. 速查表使用说明](#13-速查表使用说明)
-- [14. 最终文件清单](#14-最终文件清单)
-- [15. 如何转换成个人笔记](#15-如何转换成个人笔记)
-- [16. 必须能回答的问题](#16-必须能回答的问题)
-- [17. 最终记忆模型](#17-最终记忆模型)
-- [18. 官方文档阅读清单](#18-官方文档阅读清单)
+- [Code Artifact Index](#code-artifact-index)
+- [1. Chapter Scope and Technical Boundaries](#1-chapter-scope-and-technical-boundaries)
+- [2. Why This Chapter Matters](#2-why-this-chapter-matters)
+- [3. Prerequisite Contract](#3-prerequisite-contract)
+- [4. Learning Objectives](#4-learning-objectives)
+- [5. Learning Sequence](#5-learning-sequence)
+- [6. Core Terminology and Mechanism Layers](#6-core-terminology-and-mechanism-layers)
+- [7. Underlying Execution Model](#7-underlying-execution-model)
+- [8. Recommended Practice Structure](#8-recommended-practice-structure)
+- [9. Build, Run, and Debug Methods](#9-build-run-and-debug-methods)
+- [10. Section-Based Teaching and Practice](#10-section-based-teaching-and-practice)
+  - [10.1 First Core Mechanism](#section-10-1)
+  - [10.2 Second Core Mechanism](#section-10-2)
+- [11. API, Syntax, Compiler Flag, or Tool Index](#11-api-syntax-compiler-flag-or-tool-index)
+- [12. Common Error and Diagnostic Table](#12-common-error-and-diagnostic-table)
+- [13. Final Mini Project](#13-final-mini-project)
+- [14. Retrieval Practice and Concept Compression](#14-retrieval-practice-and-concept-compression)
+- [15. Artifact Responsibility and Verification Matrix](#15-artifact-responsibility-and-verification-matrix)
+- [16. Study Note Conversion Requirements](#16-study-note-conversion-requirements)
+- [17. Final Assessment Questions](#17-final-assessment-questions)
+- [18. Final Mental Model](#18-final-mental-model)
+- [19. Official Documentation Reading List](#19-official-documentation-reading-list)
 
-## 本章代码定位索引
+## Code Artifact Index
 
-| 学习目标 | 文件或片段 | 类型 | 章节 |
+| Learning Goal | File, Snippet, or Template | Artifact Type | Section |
 | --- | --- | --- | --- |
-| 替换为实际目标 | `Snippet: replace with a mechanism-specific label` | 概念片段 | 9.1 |
-| 替换为实际目标 | `Template: replace with a verified real path` | 模板占位 | 9.2 |
+| Replace with a concrete goal | `Snippet: replace with a mechanism-specific label` | Conceptual snippet | 10.1 |
+| Replace with a concrete goal | `Template: replace with a reusable pattern label` | Reusable template | 10.2 |
+| Replace only after verification | `src/main.cpp` | Real file | 13 |
 
-## 0. 文件定位
+## 1. Chapter Scope and Technical Boundaries
 
-说明本章在学习路径中的位置、目标文件、适用阶段、前后关系和不覆盖的边界。
+Define exactly what this chapter covers, what it excludes, the prerequisite contract, the C++ standard level, the compiler/toolchain context, and the mechanism boundaries that will be studied.
 
-## 1. 为什么要学习本章
+- Covered topics:
+- Explicit exclusions:
+- Required prior knowledge:
+- C++ standard level:
+- Toolchain context:
+- Mechanism boundaries:
 
-解释本章解决的具体理解障碍、错误模式和工程问题。
+## 2. Why This Chapter Matters
 
-## 2. 前置概念
+Explain the concrete misunderstanding, error pattern, or engineering problem this chapter solves. Connect the topic to readable C++ code, reliable builds, predictable diagnostics, and safe maintenance.
 
-列出必要前置概念，并说明每项为什么必要。
+## 3. Prerequisite Contract
 
-## 3. 学习目标
+List the required prior concepts and explain why each one is necessary.
 
-用可验证的能力描述学习结果：解释、预测、编译、调试、分析对象、判断所有权和识别错误。
+| Prerequisite | Required Understanding | Why It Matters Here |
+| --- | --- | --- |
+| Replace with a prerequisite | Replace with the required level | Replace with the mechanism dependency |
 
-## 4. 推荐学习顺序
+## 4. Learning Objectives
 
-给出从源代码、编译期、链接期到运行期和生命周期的学习顺序，并解释排序理由。
+Describe verifiable learner outcomes. Prefer actions such as explain, predict, compile, debug, inspect, classify, and correct.
 
-## 5. 核心术语表
+- Explain:
+- Predict:
+- Compile or run:
+- Debug:
+- Analyze lifetime or ownership:
+- Recognize diagnostics:
 
-| Term | 中文说明 | Layer | Why It Matters |
+## 5. Learning Sequence
+
+Give a justified sequence from source code to compile time, link time, runtime, object lifetime, ownership, and tooling. Explain why this order reduces misconceptions.
+
+## 6. Core Terminology and Mechanism Layers
+
+| Term | Definition | Mechanism Layer | Why It Matters |
 | --- | --- | --- | --- |
-| example term | 替换为精确定义 | syntax / compile time / link time / runtime / lifetime / toolchain | 替换为本章作用 |
+| example term | Replace with a precise definition | syntax / compile time / link time / runtime / lifetime / toolchain | Replace with the chapter-specific role |
 
-## 6. 底层模型
+## 7. Underlying Execution Model
 
-建立与本章直接相关的模型，例如：
+Build a model directly related to this chapter.
 
 <div class="macos-code-window">
   <div class="macos-code-titlebar">
@@ -139,11 +157,31 @@ source file
 ```
 </div>
 
-## 7. 推荐目录结构
+Explain the model with concrete objects, symbols, expressions, values, storage, ownership, and lifetime where relevant.
 
-区分真实项目结构、文档结构、概念片段和最终小项目结构。真实路径必须存在；不存在的示例必须标为 `Snippet:` 或 `Template:`。
+## 8. Recommended Practice Structure
 
-## 8. 编译与运行方式
+Separate real project structure, documentation structure, conceptual snippets, reusable templates, and final mini project structure. Real paths must exist. Nonexistent examples must use `Snippet:` or `Template:`.
+
+<div class="macos-code-window">
+  <div class="macos-code-titlebar">
+    <span class="macos-code-dot macos-code-dot-red"></span>
+    <span class="macos-code-dot macos-code-dot-yellow"></span>
+    <span class="macos-code-dot macos-code-dot-green"></span>
+    <span class="macos-code-title">Structure</span>
+  </div>
+
+```txt
+src/
+  main.cpp
+tests/
+  CMakeLists.txt
+```
+</div>
+
+## 9. Build, Run, and Debug Methods
+
+State the expected toolchain environment, target names, entry points, validation commands, and failure-diagnosis methods.
 
 <div class="macos-code-window">
   <div class="macos-code-titlebar">
@@ -154,41 +192,41 @@ source file
   </div>
 
 ```bash
-cmake --preset msvc-debug
-cmake --build --preset msvc-debug
-ctest --preset msvc-debug
+cmake --preset clion-msvc-debug
+cmake --build --preset clion-msvc-debug
+ctest --preset clion-msvc-debug
 ```
 </div>
 
-说明工具链环境、目标名称、预期入口和失败诊断方法。
+## 10. Section-Based Teaching and Practice
 
-## 9. 分节教学与练习
+Each subsection must teach one independent mechanism with a concrete evidence chain. Do not copy generic paragraphs between subsections.
 
-<a id="section-9-1"></a>
+<a id="section-10-1"></a>
 
-### 9.1 第一个核心机制
+### 10.1 First Core Mechanism
 
-**结论：**
+**Conclusion:**
 
-写出只能用于本节的具体结论。
+Write a concrete conclusion that only fits this mechanism.
 
-**本节解决的问题：**
+**Problem solved by this section:**
 
-说明需要预测或解释的具体行为。
+Describe the exact behavior the learner must predict or explain.
 
-**技术意义：**
+**Technical significance:**
 
-说明该机制解决的语言或工程问题。
+Explain the language or engineering problem this mechanism solves.
 
-**边界：**
+**Boundary classification:**
 
-区分语法、预处理、编译期、翻译单元、链接期、运行期、对象模型、内存模型、类型系统和工具链中实际相关的层。
+Identify the relevant layers: syntax, preprocessing, compile time, translation units, linking, runtime, object model, memory model, type system, lifetime, ownership, standard library, CMake, or toolchain.
 
-**底层机制：**
+**Mechanism trace:**
 
-追踪具体类型、表达式、符号、对象、存储、所有权和生命周期。
+Track concrete types, expressions, declarations, definitions, symbols, objects, storage, ownership, and lifetime.
 
-**示例代码：**
+**Example code:**
 
 <div class="macos-code-window">
   <div class="macos-code-titlebar">
@@ -208,113 +246,169 @@ int main() {
 ```
 </div>
 
-**逐行解释：**
+**Line-by-line explanation:**
 
-解释每一条机制关键语句。
+Explain every mechanism-critical statement.
 
-**编译期过程：**
+**Compile-time process:**
 
-说明名字查找、类型检查、重载决议、模板实例化或常量求值。
+Explain name lookup, parsing, type checking, overload resolution, template instantiation, or constant evaluation where relevant.
 
-**链接过程：**
+**Link process:**
 
-若相关，说明符号、定义和目标连接关系；不相关时明确说明。
+If relevant, explain symbols, definitions, object files, and linked targets. If not relevant, state why linking does not affect the mechanism.
 
-**运行期过程：**
+**Runtime process:**
 
-按顺序说明控制流和副作用。
+Explain control flow, side effects, values, and observable output in order.
 
-**对象生命周期与所有权：**
+**Object lifetime and ownership:**
 
-列出对象、存储期、生命周期起止、所有者、别名以及析构顺序。
+List objects, storage duration, lifetime start and end, owners, aliases, and destruction order.
 
-**复制、移动、分配与销毁：**
+**Copying, moving, allocation, and destruction:**
 
-若相关，解释每次复制、移动、分配和销毁；不相关时明确说明。
+Explain every relevant copy, move, allocation, and destruction. If not relevant, state why.
 
-**为什么会得到这个结果：**
+**Why this result occurs:**
 
-把机制过程与具体输出或诊断连接起来。
+Connect the mechanism trace to the output, diagnostic, or behavior.
 
-**对比情况：**
+**Contrasting case:**
 
-提供能改变结果的最小对比，并解释改变发生在哪一层。
+Provide the smallest useful contrast and explain which layer changes.
 
-**常见错误、违反规则与修正：**
+**Common mistake, violated rule, and correction:**
 
-给出错误代码、错误类别、精确规则、原因、修正版本和以后识别方法。
+Give wrong code, error category, exact violated rule, cause, corrected code, and recognition method.
 
-**与真实项目的关系：**
+**Relationship to real project work:**
 
-说明该问题在接口、资源管理、构建、测试或调试中的表现。
+Explain how the mechanism appears in interfaces, resource management, builds, tests, or debugging.
 
-**最终记忆模型：**
+**Final local mental model:**
 
-用一句可用于预测代码行为的规则收束本节。
+End with one predictive rule for this subsection.
 
-<a id="section-9-2"></a>
+<a id="section-10-2"></a>
 
-### 9.2 第二个核心机制
+### 10.2 Second Core Mechanism
 
-按 9.1 的结构写另一条独立、可验证、与本节实际代码绑定的机制证据链。不得复制通用段落填充标签。
+Use the same structure as section 10.1, but bind it to a different concrete mechanism. Do not duplicate generic text.
 
-## 10. API、语法与工具索引
+## 11. API, Syntax, Compiler Flag, or Tool Index
 
-| Syntax / API / Tool | Layer | Meaning | Common Mistake |
+Include this section when the chapter introduces syntax forms, standard-library APIs, compiler flags, build commands, or debugging tools.
+
+| Syntax, API, Flag, or Tool | Layer | Meaning | Common Mistake |
 | --- | --- | --- | --- |
-| replace | compile time / runtime / build | 替换为精确作用 | 替换为实际误用 |
+| replace | compile time / runtime / build | Replace with the exact role | Replace with an actual misuse |
 
-## 11. 常见错误表
+## 12. Common Error and Diagnostic Table
 
-| Wrong Code | Error Type | Violated Rule | Why It Fails | Correction | Recognition |
+| Wrong Code or Action | Error Type | Diagnostic or Symptom | Violated Rule | Correct Form | Recognition Method |
 | --- | --- | --- | --- | --- | --- |
-| `replace` | compile / link / runtime / UB / sanitizer / static analysis / CMake / tooling | 替换 | 替换 | 替换 | 替换 |
+| Replace with wrong code | compile time / link time / runtime / undefined behavior / sanitizer / CMake | Replace with observed diagnostic | Replace with the precise rule | Replace with the fix | Replace with a future recognition cue |
 
-## 12. 最终小项目
+## 13. Final Mini Project
 
-最终小项目只用于整合本章机制，不替代前面的分节教学。
+The mini project must integrate the chapter mechanisms. It must not replace section-by-section teaching.
 
-### 项目目标
+### Project Goal
 
-说明目标以及它整合的已讲解机制。
+State what the project demonstrates and which chapter mechanisms it integrates.
 
-### 项目结构
+### Project Structure
 
-列出经过本地验证的真实路径。
+Use real paths only after verifying them. Otherwise use `Template:`.
 
-### 完整代码
+<div class="macos-code-window">
+  <div class="macos-code-titlebar">
+    <span class="macos-code-dot macos-code-dot-red"></span>
+    <span class="macos-code-dot macos-code-dot-yellow"></span>
+    <span class="macos-code-dot macos-code-dot-green"></span>
+    <span class="macos-code-title">Template: final mini project structure</span>
+  </div>
 
-为每个真实文件提供完整代码，并保持 title bar、结构和最终文件清单一致。
+```txt
+examples/
+  chapter-n-topic/
+    main.cpp
+```
+</div>
 
-### 运行与验证
+### Complete Code
 
-提供构建、运行、测试、预期输出、核心执行流程和常见失败。
+Provide complete code for each real verified file or clearly label conceptual code as `Snippet:` or `Template:`.
 
-## 13. 速查表使用说明
+### Run and Verify
 
-说明本章何时需要独立速查表，并指向 `cpp-cheatsheet-writer`。除非用户明确要求，不在本指南中嵌入完整速查表。
+Explain the command, expected result, and failure diagnosis.
 
-## 14. 最终文件清单
+## 14. Retrieval Practice and Concept Compression
 
-| File | Role | Status |
+Help the learner convert the chapter into durable recall without turning the guide into a standalone cheatsheet.
+
+### Review Questions
+
+- Replace with a mechanism-focused question.
+
+### Concept Compression Prompts
+
+- Compress the mechanism into one sentence without losing compile-time, link-time, runtime, lifetime, or ownership boundaries.
+
+### Error-Recognition Prompts
+
+- Given a diagnostic or symptom, identify the violated rule and the mechanism layer.
+
+### Prediction Tasks
+
+- Predict the output, diagnostic, object lifetime sequence, or link result before reading the explanation.
+
+## 15. Artifact Responsibility and Verification Matrix
+
+List every real file, snippet, command, output, and generated artifact used by the guide.
+
+| Artifact | Kind | Responsibility | Real or Conceptual | Validation Command | Expected Result |
+| --- | --- | --- | --- | --- | --- |
+| `src/main.cpp` | Real file | Replace with responsibility | Real path, verified before delivery | `Test-Path src/main.cpp` | `True` |
+| `Snippet: replace with label` | Code snippet | Explain one mechanism | Conceptual snippet | Not executable unless copied into a verified file | Explanation matches the mechanism |
+| `Template: replace with label` | Reusable pattern | Provide safe structure | Conceptual template | Review against stated assumptions | Assumptions are explicit |
+| `Terminal` | Command | Build, run, inspect, or debug | Command | Replace with actual command | Replace with expected result |
+| `Output` | Expected output | Confirm behavior | Expected output | Replace with actual command | Replace with expected output |
+| `Error` | Diagnostic | Explain failure mode | Diagnostic text | Replace with reproducing command when available | Diagnostic category is correct |
+
+## 16. Study Note Conversion Requirements
+
+Explain how to convert this chapter into personal notes without losing important mechanisms.
+
+- Preserve definitions and boundary layers.
+- Keep real paths separate from conceptual snippets.
+- Keep diagnostics connected to violated rules.
+- Keep examples small enough to rerun.
+
+## 17. Final Assessment Questions
+
+Ask questions that require mechanism-level answers.
+
+1. Replace with a compile-time reasoning question.
+2. Replace with a link-time or build-system reasoning question when relevant.
+3. Replace with a runtime behavior question.
+4. Replace with a lifetime or ownership question.
+5. Replace with an error-diagnosis question.
+
+## 18. Final Mental Model
+
+Summarize the chapter as a predictive model the learner can use when reading or debugging C++ code.
+
+## 19. Official Documentation Reading List
+
+List official or authoritative sources used or recommended.
+
+| Source | Topic | Reason to Read |
 | --- | --- | --- |
-| `Template: replace with the real guide path` | 本章指南 | 生成时替换 |
-| `Template: replace with a verified practice path` | 真实练习 | 生成时替换 |
-
-不要把概念 `Snippet:`、`Template:`、只读参考资料或未创建路径列为真实文件。
-
-## 15. 如何转换成个人笔记
-
-说明如何整理规则、对象表、生命周期图、符号表、错误表和验证命令。
-
-## 16. 必须能回答的问题
-
-列出覆盖编译期、链接期、运行期、生命周期、所有权和工具链的评估问题。
-
-## 17. 最终记忆模型
-
-总结能够预测行为、输出和错误类别的核心模型。
-
-## 18. 官方文档阅读清单
-
-列出权威资料、阅读重点和任何 `Verification Needed` 项。
+| `https://isocpp.org/` | C++ status and official context | Replace with chapter relevance |
+| `https://en.cppreference.com/` | Language and standard library reference | Replace with specific page relevance |
+| `https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines` | Engineering guidelines | Replace with specific guideline relevance |
+| `https://learn.microsoft.com/cpp/` | MSVC and Windows toolchain | Replace with specific toolchain relevance |
+| `https://cmake.org/cmake/help/latest/` | CMake behavior | Replace with specific CMake relevance |

@@ -1,39 +1,58 @@
-# 最小安全代码模板
+# Minimal Code Template
 
-## 模板名称
+Use this asset for compact, safe, copyable C++ patterns.
 
-### 适用场景
+## Snippet Form
 
-用一两句话说明适用边界和假设。
-
-### 代码
-
-真实路径只用于已验证文件；可复用模式使用 `Template:`。
+Use `Snippet:` when the code is conceptual and not tied to a verified repository path.
 
 <div class="macos-code-window">
   <div class="macos-code-titlebar">
     <span class="macos-code-dot macos-code-dot-red"></span>
     <span class="macos-code-dot macos-code-dot-yellow"></span>
     <span class="macos-code-dot macos-code-dot-green"></span>
-    <span class="macos-code-title">Template: exclusive resource ownership</span>
+    <span class="macos-code-title">Snippet: automatic object lifetime</span>
+  </div>
+
+```cpp
+#include <iostream>
+
+int main() {
+    const int score = 42;
+    std::cout << score << '\n';
+}
+```
+</div>
+
+## Template Form
+
+Use `Template:` when the code is a reusable pattern and the assumptions are stated.
+
+<div class="macos-code-window">
+  <div class="macos-code-titlebar">
+    <span class="macos-code-dot macos-code-dot-red"></span>
+    <span class="macos-code-dot macos-code-dot-yellow"></span>
+    <span class="macos-code-dot macos-code-dot-green"></span>
+    <span class="macos-code-title">Template: RAII owner skeleton</span>
   </div>
 
 ```cpp
 #include <memory>
 
-template <typename Resource>
-using ResourceOwner = std::unique_ptr<Resource>;
+class ResourceOwner {
+public:
+    explicit ResourceOwner(std::unique_ptr<int> resource)
+        : resource_(std::move(resource)) {}
+
+private:
+    std::unique_ptr<int> resource_;
+};
 ```
 </div>
 
-### 复制规则
+## Assumptions
 
-- 只保留当前主题所需代码。
-- 使用有意义的类型和变量名。
-- 明确所有权、生命周期和异常边界。
-- 不加入无关框架或依赖。
-
-### 机制提醒
-
-用一两句话说明模板依赖的编译期、运行期、对象或所有权机制。
-
+- The snippet is intentionally minimal.
+- The ownership model is explicit.
+- The code comments, identifiers, and runtime strings are English.
+- Additional project-specific includes, namespaces, and build targets must be verified before using a real path.

@@ -5,7 +5,11 @@ Use `cpp-cheatsheet-writer` when creating standalone C++ cheatsheets and quick r
 
 Do not merge cheatsheets into learning guides.
 Do not expand cheatsheets into full tutorials.
-Do not use learning guides as quick-reference documents unless the user explicitly asks for a guide with an extra cheatsheet section.
+Do not embed standalone cheatsheets inside learning guides unless the user explicitly asks for an additional cheatsheet section.
+
+All C++ learning materials generated in this repository must be written in English.
+All skill instructions, templates, references, headings, section names, table headers, prose, code comments, commands, outputs, diagnostics, and final responses for C++ learning work must be English.
+Do not use Chinese characters in generated C++ learning materials unless the user explicitly asks for translation work.
 
 The project runs in CLion on Windows with CMake and the MSVC compiler toolchain.
 
@@ -23,8 +27,7 @@ Use official documentation and authoritative references first:
 Do not rely only on model memory for C++ standards, compiler behavior, CMake behavior, library APIs, testing tools, package managers, frameworks, or career/project direction.
 
 Generated code examples must use the mandatory macOS-style title bar followed by Markdown fenced code blocks.
-Do not put source code inside raw HTML `<pre><code>`.
+Do not put source code inside raw HTML `<pre><code>` blocks.
 
-Guide and cheatsheet body text should be Chinese.
-Code, identifiers, filenames, commands, compiler flags, API names, raw errors, and code comments must be English.
+Code, identifiers, filenames, commands, compiler flags, API names, raw errors, terminal output, and code comments must be English.
 Source-code blocks and source-code comments must not contain Chinese characters.

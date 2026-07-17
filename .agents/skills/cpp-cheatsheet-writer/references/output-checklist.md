@@ -6,7 +6,7 @@ Before final delivery, verify every applicable item with concrete evidence.
 
 - The output is a cheatsheet, not a full tutorial.
 - Scope and exclusions are explicit.
-- A long cheatsheet has `## 目录`.
+- A long cheatsheet has `## Table of Contents`.
 - The TOC matches actual headings.
 - Full chapter-only sections are absent.
 - No final mini project appears unless explicitly requested.
@@ -14,7 +14,9 @@ Before final delivery, verify every applicable item with concrete evidence.
 
 ## Language and Boundaries
 
-- Body text is Chinese.
+- Body text is English.
+- Headings, section names, table headers, captions, explanations, examples, commands, outputs, diagnostics, and final responses are English.
+- No Chinese characters appear in generated C++ learning materials unless the user explicitly asks for translation work.
 - Code, identifiers, filenames, commands, compiler flags, API names, package names, tool names, raw compiler errors, raw linker errors, raw runtime errors, runtime strings, and source comments contain no Chinese characters.
 - Syntax, preprocessing, compile time, translation units, linking, runtime, object model, memory model, type system, ownership/lifetime, standard-library, CMake, and toolchain behavior are distinguished when relevant.
 - Portable language rules are separated from compiler/platform behavior.
@@ -24,7 +26,7 @@ Before final delivery, verify every applicable item with concrete evidence.
 - Syntax/API tables cover the requested scope.
 - Comparison tables explain real differences rather than listing names.
 - Comparison rows address compile/link/runtime, objects, ownership, lifetime, copy/move, or portability when relevant.
-- Every error entry includes wrong code, category, violated rule, cause, correct code, and recognition method.
+- Every error entry includes wrong code or action, category, diagnostic or symptom, violated rule, cause, correct form, and recognition method.
 - Minimal templates are short, semantic, safe to copy, and free of unrelated boilerplate.
 - Ownership, lifetime, exception, portability, and toolchain assumptions are stated when relevant.
 - CMake/build commands, compiler flags, and sanitizer/debugging commands are included when relevant.
@@ -79,6 +81,6 @@ Do not deliver while any condition is true:
 5. Compile-time, link-time, runtime, ownership, or lifetime behavior is conflated.
 6. Any real-looking path does not exist.
 7. Any major block violates the macOS code-window policy.
-8. Source code or source comments contain Chinese characters.
+8. Source code, source comments, cheatsheet prose, headings, table headers, examples, templates, references, or final responses contain Chinese characters.
 9. Version-sensitive claims are unsupported and unmarked.
 10. Validation was not run but is reported as passed.

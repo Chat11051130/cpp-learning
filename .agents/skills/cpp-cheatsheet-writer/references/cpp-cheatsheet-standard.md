@@ -12,41 +12,40 @@ Use this standard for standalone modern C++ cheatsheets, quick references, synta
 
 ## Language Rules
 
-- Write ordinary body text in Chinese.
-- Keep important technical terms in English or introduce Chinese with English in parentheses.
+- Write the cheatsheet body in English.
+- Write headings, section names, table headers, captions, explanations, examples, commands, outputs, diagnostics, references, and final responses in English.
 - Keep code, identifiers, filenames, commands, compiler flags, API names, package names, tool names, raw compiler errors, raw linker errors, raw runtime errors, runtime strings, and source comments in English.
-- Do not put Chinese characters in source-code blocks or source comments.
-- English table headers are allowed when they improve scanning.
+- Do not put Chinese characters in source-code blocks, source comments, cheatsheet prose, headings, table headers, examples, templates, references, or generated C++ reference materials.
 
 ## Recommended Structure
 
 For a substantial standalone cheatsheet, use:
 
-1. `## 目录`
-2. `## 0. 范围`
-3. `## 1. 核心心智模型`
-4. `## 2. 一句话概念图`
-5. `## 3. 语法与 API 速查`
-6. `## 4. 编译期与链接期行为`
-7. `## 5. 运行期行为`
-8. `## 6. 对象、所有权与生命周期规则`
-9. `## 7. 相似概念对比`
-10. `## 8. 常见错误诊断`
-11. `## 9. 工程使用场景`
-12. `## 10. 最小安全模板`
-13. `## 11. 工具链命令`
-14. `## 12. 调试检查表`
-15. `## 13. 需要回到完整指南复习的内容`
-16. `## 14. 官方文档`
+1. `## Table of Contents`
+2. `## 1. Scope and Assumptions`
+3. `## 2. Core Mental Model`
+4. `## 3. One-Sentence Concept Map`
+5. `## 4. Syntax and API Quick Reference`
+6. `## 5. Compile-Time and Link-Time Behavior`
+7. `## 6. Runtime Behavior`
+8. `## 7. Ownership, Lifetime, Object Model, and Memory Model Rules`
+9. `## 8. Similar-Concept Comparison`
+10. `## 9. Error Diagnosis`
+11. `## 10. Practical Engineering Usage`
+12. `## 11. Minimal Safe Templates`
+13. `## 12. Toolchain Commands`
+14. `## 13. Debugging Checklist`
+15. `## 14. Full-Guide Review Triggers`
+16. `## 15. Official Documentation References`
 
 A short cheatsheet may omit the TOC and irrelevant sections. A long cheatsheet must keep its TOC synchronized with actual headings.
 
 Do not import:
 
-- Full chapter positioning.
+- Full chapter scoping structure.
 - Learning sequence.
-- Core `9.x` teaching sections.
-- Chapter code-location index.
+- Core teaching subsections.
+- Chapter code artifact index.
 - Full line-by-line tutorial requirements.
 - Mandatory final mini project.
 - Final assessment chapter structure.
@@ -55,8 +54,10 @@ Do not import:
 
 Prioritize:
 
-- One-sentence concept summaries.
-- Syntax patterns.
+- Scope and assumptions.
+- Core mental model.
+- One-sentence concept map.
+- Syntax and API quick reference.
 - Compile-time behavior.
 - Link-time behavior.
 - Runtime behavior.
@@ -64,13 +65,15 @@ Prioritize:
 - Object-model rules.
 - Memory-model notes when relevant.
 - Standard-library contract notes.
-- CMake and build commands.
+- Practical engineering usage.
+- Toolchain commands.
 - Compiler flags.
 - Sanitizer and debugging commands.
 - Similar-concept comparisons.
 - Error diagnosis tables.
 - Minimal safe code templates.
-- Official documentation notes.
+- Review triggers for full-guide study.
+- Official documentation references.
 
 ## Comparison Rule
 
@@ -92,12 +95,13 @@ Do not produce name-only or syntax-only comparisons.
 
 Every error entry must contain:
 
-1. Wrong code.
+1. Wrong code or action.
 2. Error category.
-3. Violated rule.
-4. Why it fails.
-5. Correct code.
-6. How to recognize the same error later.
+3. Diagnostic or symptom.
+4. Violated rule.
+5. Why it fails.
+6. Correct code or action.
+7. How to recognize the same error later.
 
 Use precise categories: preprocessing, compile, link, runtime, undefined behavior, logic, sanitizer, CMake, or toolchain.
 

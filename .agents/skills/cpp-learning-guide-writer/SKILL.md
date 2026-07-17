@@ -7,9 +7,9 @@ description: "Create, update, expand, or review teaching-oriented Markdown learn
 
 ## Purpose
 
-Write rigorous Chinese teaching documents that explain C++ mechanisms, boundaries, and engineering use. Reject shallow summaries, API-only lists, snippet collections, and final projects that replace section-by-section teaching.
+Write rigorous English teaching documents that explain C++ mechanisms, boundaries, and engineering use. Reject shallow summaries, API-only lists, snippet collections, and final projects that replace section-by-section teaching.
 
-This is an instruction-only skill. Do not clean the project, reconfigure CMake, install dependencies, implement features, or modify ordinary source files, exercises, tests, or build files while writing a guide.
+This is an instruction-only skill. Do not clean the project, reconfigure CMake, install dependencies, implement features, write standalone cheatsheets, create quick references, fix unrelated bugs, or modify ordinary source files, exercises, tests, or build files while writing a guide.
 
 ## Resource Map
 
@@ -38,12 +38,12 @@ This is an instruction-only skill. Do not clean the project, reconfigure CMake, 
    - Verify version-sensitive claims instead of relying only on memory.
    - Mark inaccessible or unresolved claims as `Verification Needed`.
 
-4. Write explanation-led content.
-   - Write ordinary body text and structural headings in Chinese.
+4. Write explanation-led English content.
+   - Write the guide body, headings, section names, tables, examples, code comments, commands, outputs, diagnostics, and final response in English.
    - Keep code, identifiers, filenames, commands, compiler flags, API names, package names, tool names, raw compiler errors, raw linker errors, raw runtime errors, runtime strings, and code comments in English.
-   - Do not place Chinese characters in source-code blocks or source-code comments.
+   - Do not place Chinese characters in source-code blocks, source-code comments, headings, table headers, examples, templates, references, or generated guide prose.
    - Use a specific H1 containing the technology or topic, chapter number, and concrete chapter name.
-   - Keep `## 目录` and `## 本章代码定位索引` synchronized with actual headings and verified paths.
+   - Keep `## Table of Contents` and `## Code Artifact Index` synchronized with actual headings and verified paths.
    - Mark non-file conceptual examples as `Snippet:` or `Template:`; never present a nonexistent path as a real file.
 
 5. Teach the relevant C++ boundaries.
@@ -65,28 +65,35 @@ This is an instruction-only skill. Do not clean the project, reconfigure CMake, 
 Every full chapter guide must include:
 
 - A specific H1.
-- `## 目录`.
-- `## 本章代码定位索引`.
-- File positioning and scope boundaries.
-- Why the chapter should be learned.
-- Prerequisites and learning objectives.
-- A justified learning sequence.
-- Core terminology with mechanism-layer classification.
-- An underlying model.
-- Recommended directory structure.
-- Compilation and execution methods.
-- Section-based teaching and practice.
-- API, syntax, compiler-flag, or tool index when relevant.
-- A common error table.
-- A final mini project that integrates rather than replaces core teaching.
-- A note explaining when to use `cpp-cheatsheet-writer`.
-- A final file list.
-- Study-note conversion requirements.
-- Final assessment questions.
-- A final memory model.
-- An official documentation reading list.
+- `## Table of Contents`.
+- `## Code Artifact Index`.
+- `## 1. Chapter Scope and Technical Boundaries`.
+- `## 2. Why This Chapter Matters`.
+- `## 3. Prerequisite Contract`.
+- `## 4. Learning Objectives`.
+- `## 5. Learning Sequence`.
+- `## 6. Core Terminology and Mechanism Layers`.
+- `## 7. Underlying Execution Model`.
+- `## 8. Recommended Practice Structure`.
+- `## 9. Build, Run, and Debug Methods`.
+- `## 10. Section-Based Teaching and Practice`.
+- `## 11. API, Syntax, Compiler Flag, or Tool Index` when relevant.
+- `## 12. Common Error and Diagnostic Table`.
+- `## 13. Final Mini Project`.
+- `## 14. Retrieval Practice and Concept Compression`.
+- `## 15. Artifact Responsibility and Verification Matrix`.
+- `## 16. Study Note Conversion Requirements`.
+- `## 17. Final Assessment Questions`.
+- `## 18. Final Mental Model`.
+- `## 19. Official Documentation Reading List`.
 
-List every core `9.x` subsection in the TOC. Use stable explicit anchors such as `<a id="section-9-1"></a>` immediately before `### 9.1 ...`, and link the matching TOC item to `#section-9-1`.
+`Chapter Scope and Technical Boundaries` defines exactly what the chapter covers, what it excludes, the prerequisite contract, the C++ standard level, the compiler/toolchain context, and the mechanism boundaries that will be studied.
+
+`Retrieval Practice and Concept Compression` helps the learner convert the chapter into durable recall without turning the guide into a standalone cheatsheet. Include review questions, concept compression prompts, error-recognition prompts, and small prediction tasks.
+
+`Artifact Responsibility and Verification Matrix` lists every real file, snippet, command, output, and generated artifact used by the guide, with its responsibility, whether it is a real path or conceptual snippet, the command that validates it, and the expected result.
+
+List every core `10.x` subsection in the TOC. Use stable explicit anchors such as `<a id="section-10-1"></a>` immediately before `### 10.1 ...`, and link the matching TOC item to `#section-10-1`.
 
 ## Mechanism Evidence Rule
 
@@ -144,8 +151,8 @@ Separate the observed diagnostic from the language, library, lifetime, linkage, 
 ## Guide and Cheatsheet Separation
 
 - Do not turn the guide into a quick-reference document.
-- Do not embed a standalone cheatsheet unless the user explicitly asks for an extra cheatsheet section.
-- Include only a short usage note pointing readers to `cpp-cheatsheet-writer` for recall and lookup.
+- Do not embed a standalone cheatsheet unless the user explicitly asks for one.
+- Use `cpp-cheatsheet-writer` for standalone recall and lookup documents.
 - Do not allow the final mini project, file tree, tables, or code volume to displace core teaching.
 
 ## Mandatory macOS-Style Code Windows
@@ -162,13 +169,13 @@ Separate the observed diagnostic from the language, library, lifetime, linkage, 
 
 Hard-fail delivery when:
 
-- The H1, TOC, code-location index, or actual headings disagree.
+- The H1, TOC, code artifact index, or actual headings disagree.
 - A core subsection is label-only filler or lacks a mechanism evidence chain.
 - Compile-time, link-time, runtime, lifetime, or ownership claims are conflated.
 - A real-looking path does not exist.
 - A final mini project substitutes for core teaching.
 - A code window lacks the required title bar, fenced block, dots, language identifier, or self-contained CSS.
-- Source code or source comments contain Chinese characters.
+- Source code, source comments, guide prose, headings, section names, table headers, examples, templates, references, or final responses contain Chinese characters.
 - Version-sensitive claims lack authoritative support or `Verification Needed`.
 - Validation was not run but the final response claims it passed.
 
