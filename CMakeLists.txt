@@ -24,4 +24,5 @@ target_link_libraries(cpp_fundamental_app
 
 enable_testing()
 
+add_subdirectory(chapters)
 add_subdirectory(tests)
