@@ -9,7 +9,7 @@ Before final delivery, verify every applicable item with concrete evidence.
 - `## Table of Contents` exists near the top.
 - `## Code Artifact Index` exists.
 - The TOC matches actual headings.
-- Directory name, filename, H1, TOC, code artifact index, title bars, and artifact responsibility matrix use a consistent chapter identity.
+- Directory name, filename, H1, TOC, code artifact index, code-block labels, and artifact responsibility matrix use a consistent chapter identity.
 - `## 1. Chapter Scope and Technical Boundaries` exists.
 - `## 14. Retrieval Practice and Concept Compression` exists.
 - `## 15. Artifact Responsibility and Verification Matrix` exists.
@@ -46,7 +46,7 @@ Before final delivery, verify every applicable item with concrete evidence.
 ## Paths and Artifacts
 
 - Every real path exists locally.
-- Real paths match nearby structures and code-window title bars.
+- Real paths match nearby structures and code-block labels.
 - Conceptual examples use `Snippet:`.
 - Reusable patterns use `Template:`.
 - Terminal commands are labeled `Terminal`.
@@ -54,24 +54,14 @@ Before final delivery, verify every applicable item with concrete evidence.
 - Diagnostics are labeled `Error`.
 - No conceptual label masquerades as a real file.
 
-## macOS-Style Code Windows
+## Plain Markdown Code Blocks
 
-- Every major code, CMake, terminal, output, compiler, linker, and sanitizer block uses the HTML title bar plus a normal fenced Markdown block.
-- Every title bar has red, yellow, and green dots.
-- Every title bar shows a verified path, `Snippet:`, `Template:`, `Terminal`, `Output`, or `Error`.
-- Decorative elements remain outside fenced content.
-- No source appears inside raw HTML `<pre><code>`.
-- Fences use `cpp`, `cmake`, `bash`, `json`, `txt`, `md`, or `yaml` appropriately.
-- Standalone CSS defines:
-  - `.macos-code-window`
-  - `.macos-code-titlebar`
-  - `.macos-code-dot`
-  - `.macos-code-dot-red`
-  - `.macos-code-dot-yellow`
-  - `.macos-code-dot-green`
-  - `.macos-code-title`
-  - `.macos-code-titlebar + pre`
-  - `.macos-code-titlebar + pre code`
+- Every major code, CMake, terminal, output, compiler, linker, sanitizer, configuration, JSON, YAML, Markdown, and text block uses a plain fenced Markdown block.
+- Every major block has a short normal Markdown label immediately before it.
+- Every label shows a verified path, `Snippet:`, `Template:`, `Terminal:`, `Output:`, or `Error:`.
+- No block uses custom HTML presentation wrappers, colored-dot decorations, custom CSS presentation requirements, or raw HTML `<pre><code>`.
+- Fences use only `cpp`, `cmake`, `bash`, `json`, `yaml`, `txt`, or `md` as the opening-fence language identifier.
+- Fences do not use attributes.
 
 ## Sources and Validation
 
@@ -92,7 +82,7 @@ Do not deliver while any condition is true:
 4. Compile-time, link-time, runtime, ownership, or lifetime behavior is conflated.
 5. The final mini project substitutes for core teaching.
 6. Any real-looking path does not exist.
-7. Any major block violates the macOS code-window policy.
+7. Any major block violates the plain Markdown code-block policy.
 8. Source code, source comments, guide prose, headings, table headers, examples, templates, references, or final responses contain Chinese characters.
 9. Version-sensitive claims are unsupported and unmarked.
 10. Validation was not run but is reported as passed.

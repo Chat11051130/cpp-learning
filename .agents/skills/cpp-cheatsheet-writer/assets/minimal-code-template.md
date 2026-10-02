@@ -6,13 +6,7 @@ Use this asset for compact, safe, copyable C++ patterns.
 
 Use `Snippet:` when the code is conceptual and not tied to a verified repository path.
 
-<div class="macos-code-window">
-  <div class="macos-code-titlebar">
-    <span class="macos-code-dot macos-code-dot-red"></span>
-    <span class="macos-code-dot macos-code-dot-yellow"></span>
-    <span class="macos-code-dot macos-code-dot-green"></span>
-    <span class="macos-code-title">Snippet: automatic object lifetime</span>
-  </div>
+**Snippet:** automatic object lifetime
 
 ```cpp
 #include <iostream>
@@ -22,19 +16,12 @@ int main() {
     std::cout << score << '\n';
 }
 ```
-</div>
 
 ## Template Form
 
 Use `Template:` when the code is a reusable pattern and the assumptions are stated.
 
-<div class="macos-code-window">
-  <div class="macos-code-titlebar">
-    <span class="macos-code-dot macos-code-dot-red"></span>
-    <span class="macos-code-dot macos-code-dot-yellow"></span>
-    <span class="macos-code-dot macos-code-dot-green"></span>
-    <span class="macos-code-title">Template: RAII owner skeleton</span>
-  </div>
+**Template:** RAII owner skeleton
 
 ```cpp
 #include <memory>
@@ -48,7 +35,6 @@ private:
     std::unique_ptr<int> resource_;
 };
 ```
-</div>
 
 ## Assumptions
 

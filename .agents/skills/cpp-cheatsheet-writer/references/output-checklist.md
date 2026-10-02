@@ -40,24 +40,14 @@ Before final delivery, verify every applicable item with concrete evidence.
 - Reusable patterns use `Template:`.
 - No conceptual label masquerades as a real file.
 
-## macOS-Style Code Windows
+## Plain Markdown Code Blocks
 
-- Every major code, CMake, terminal, output, compiler, linker, and sanitizer block uses the HTML title bar plus a normal fenced Markdown block.
-- Every title bar has red, yellow, and green dots.
-- Every title bar shows a verified path, `Snippet:`, `Template:`, `Terminal`, `Output`, or `Error`.
-- Decorative elements remain outside fenced content.
-- No source appears inside raw HTML `<pre><code>`.
-- Fences use `cpp`, `cmake`, `bash`, `json`, `txt`, `md`, or `yaml` appropriately.
-- Standalone CSS defines:
-  - `.macos-code-window`
-  - `.macos-code-titlebar`
-  - `.macos-code-dot`
-  - `.macos-code-dot-red`
-  - `.macos-code-dot-yellow`
-  - `.macos-code-dot-green`
-  - `.macos-code-title`
-  - `.macos-code-titlebar + pre`
-  - `.macos-code-titlebar + pre code`
+- Every major code, CMake, terminal, output, compiler, linker, sanitizer, configuration, JSON, YAML, Markdown, and text block uses a plain fenced Markdown block.
+- Every major block has a short normal Markdown label immediately before it.
+- Every label shows a verified path, `Snippet:`, `Template:`, `Terminal:`, `Output:`, or `Error:`.
+- No block uses custom HTML presentation wrappers, colored-dot decorations, custom CSS presentation requirements, or raw HTML `<pre><code>`.
+- Fences use only `cpp`, `cmake`, `bash`, `json`, `yaml`, `txt`, or `md` as the opening-fence language identifier.
+- Fences do not use attributes.
 
 ## Sources and Validation
 
@@ -80,7 +70,7 @@ Do not deliver while any condition is true:
 4. Templates are unsafe, verbose, or unrelated to the scope.
 5. Compile-time, link-time, runtime, ownership, or lifetime behavior is conflated.
 6. Any real-looking path does not exist.
-7. Any major block violates the macOS code-window policy.
+7. Any major block violates the plain Markdown code-block policy.
 8. Source code, source comments, cheatsheet prose, headings, table headers, examples, templates, references, or final responses contain Chinese characters.
 9. Version-sensitive claims are unsupported and unmarked.
 10. Validation was not run but is reported as passed.

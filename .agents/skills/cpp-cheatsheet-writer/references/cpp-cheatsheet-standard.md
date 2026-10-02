@@ -142,15 +142,14 @@ When relevant, distinguish:
 - When compressing a guide, preserve correct terminology and rules, but omit long derivations and project walkthroughs.
 - State what was intentionally compressed and what still needs full-guide review.
 
-## Mandatory Code Presentation
+## Mandatory Plain Markdown Code Blocks
 
-- Use the HTML title bar plus a normal fenced Markdown block for every major source, CMake, terminal, output, compiler, linker, and sanitizer example.
-- Show red, yellow, and green dots.
-- Use a verified path or `Snippet:`, `Template:`, `Terminal`, `Output`, or `Error`.
-- Keep decoration outside source code.
-- Never place source in raw HTML `<pre><code>`.
-- Use `cpp`, `cmake`, `bash`, `json`, `txt`, `md`, or `yaml`.
-- A standalone document must include all CSS selectors from `assets/macos-code-window-template.md`.
+- Use a plain fenced Markdown block for every major source, CMake, terminal, output, compiler, linker, sanitizer, configuration, JSON, YAML, Markdown, and text example.
+- Place a short normal Markdown label immediately before each block.
+- Use a verified real path for a real file, or use `Snippet:`, `Template:`, `Terminal:`, `Output:`, or `Error:`.
+- Never use custom HTML presentation wrappers, colored-dot decorations, custom CSS presentation requirements, raw HTML `<pre><code>`, or fence attributes.
+- Use only a language identifier on the opening fence.
+- Use `cpp`, `cmake`, `bash`, `json`, `yaml`, `txt`, or `md`.
 
 ## Sources and Uncertainty
 

@@ -1,58 +1,6 @@
 # C++ Topic Cheatsheet
 
-Replace the topic name, assumptions, syntax, examples, commands, diagnostics, and references before using this template. Keep the document compact and lookup-oriented.
-
-<style>
-.macos-code-window {
-  overflow: hidden;
-  margin: 16px 0;
-  border: 1px solid #30363d;
-  border-radius: 12px;
-  background: #0d1117;
-}
-
-.macos-code-titlebar {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  min-height: 36px;
-  padding: 0 12px;
-  border-bottom: 1px solid #30363d;
-  background: #161b22;
-}
-
-.macos-code-dot {
-  display: inline-block;
-  width: 12px;
-  height: 12px;
-  flex: 0 0 auto;
-  border-radius: 999px;
-}
-
-.macos-code-dot-red { background: #ff5f57; }
-.macos-code-dot-yellow { background: #ffbd2e; }
-.macos-code-dot-green { background: #28c840; }
-
-.macos-code-title {
-  margin-left: 8px;
-  color: #c9d1d9;
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  font-size: 13px;
-}
-
-.macos-code-titlebar + pre {
-  overflow-x: auto;
-  margin: 0;
-  padding: 16px;
-  border-radius: 0 0 12px 12px;
-  background: transparent;
-}
-
-.macos-code-titlebar + pre code {
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  font-size: 14px;
-}
-</style>
+Replace the topic name, assumptions, syntax, examples, commands, diagnostics, and references before using this template. Keep the document compact and lookup-oriented. Use plain Markdown labels followed by fenced code blocks; do not use custom HTML code-window wrappers.
 
 ## Table of Contents
 
@@ -90,13 +38,7 @@ Use one sentence to connect syntax, compile-time behavior, link-time behavior, r
 | --- | --- | --- | --- | --- |
 | Replace with syntax or API | Replace with precise meaning | syntax / compile time / runtime / library | Replace with safe use | Replace with misuse |
 
-<div class="macos-code-window">
-  <div class="macos-code-titlebar">
-    <span class="macos-code-dot macos-code-dot-red"></span>
-    <span class="macos-code-dot macos-code-dot-yellow"></span>
-    <span class="macos-code-dot macos-code-dot-green"></span>
-    <span class="macos-code-title">Snippet: minimal syntax example</span>
-  </div>
+**Snippet:** minimal syntax example
 
 ```cpp
 #include <iostream>
@@ -106,7 +48,6 @@ int main() {
     std::cout << value << '\n';
 }
 ```
-</div>
 
 ## 5. Compile-Time and Link-Time Behavior
 
@@ -144,13 +85,7 @@ List the practical usage patterns, project boundaries, and review heuristics.
 
 Use `Template:` for reusable patterns and keep each template short.
 
-<div class="macos-code-window">
-  <div class="macos-code-titlebar">
-    <span class="macos-code-dot macos-code-dot-red"></span>
-    <span class="macos-code-dot macos-code-dot-yellow"></span>
-    <span class="macos-code-dot macos-code-dot-green"></span>
-    <span class="macos-code-title">Template: minimal safe pattern</span>
-  </div>
+**Template:** minimal safe pattern
 
 ```cpp
 #include <memory>
@@ -164,7 +99,6 @@ private:
     std::unique_ptr<int> value_;
 };
 ```
-</div>
 
 ## 12. Toolchain Commands
 

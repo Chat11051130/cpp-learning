@@ -1,60 +1,8 @@
 # C++ Chapter N: Concrete Chapter Name
 
-Replace the chapter number, title, paths, terminology, code, commands, outputs, and placeholder text before using this template. Keep the H1, table of contents, code artifact index, real file paths, title bars, and artifact matrix consistent.
+Replace the chapter number, title, paths, terminology, code, commands, outputs, and placeholder text before using this template. Keep the H1, table of contents, code artifact index, real file paths, code-block labels, and artifact matrix consistent.
 
-Use real file paths only when the matching project structure is shown and verified. Use `Snippet:` or `Template:` for conceptual examples.
-
-<style>
-.macos-code-window {
-  overflow: hidden;
-  margin: 16px 0;
-  border: 1px solid #30363d;
-  border-radius: 12px;
-  background: #0d1117;
-}
-
-.macos-code-titlebar {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  min-height: 36px;
-  padding: 0 12px;
-  border-bottom: 1px solid #30363d;
-  background: #161b22;
-}
-
-.macos-code-dot {
-  display: inline-block;
-  width: 12px;
-  height: 12px;
-  flex: 0 0 auto;
-  border-radius: 999px;
-}
-
-.macos-code-dot-red { background: #ff5f57; }
-.macos-code-dot-yellow { background: #ffbd2e; }
-.macos-code-dot-green { background: #28c840; }
-
-.macos-code-title {
-  margin-left: 8px;
-  color: #c9d1d9;
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  font-size: 13px;
-}
-
-.macos-code-titlebar + pre {
-  overflow-x: auto;
-  margin: 0;
-  padding: 16px;
-  border-radius: 0 0 12px 12px;
-  background: transparent;
-}
-
-.macos-code-titlebar + pre code {
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  font-size: 14px;
-}
-</style>
+Use real file paths only when the matching project structure is shown and verified. Use `Snippet:` or `Template:` for conceptual examples. Use plain Markdown labels followed by fenced code blocks; do not use custom HTML code-window wrappers.
 
 ## Table of Contents
 
@@ -137,13 +85,7 @@ Give a justified sequence from source code to compile time, link time, runtime, 
 
 Build a model directly related to this chapter.
 
-<div class="macos-code-window">
-  <div class="macos-code-titlebar">
-    <span class="macos-code-dot macos-code-dot-red"></span>
-    <span class="macos-code-dot macos-code-dot-yellow"></span>
-    <span class="macos-code-dot macos-code-dot-green"></span>
-    <span class="macos-code-title">Snippet: compilation and lifetime model</span>
-  </div>
+**Snippet:** compilation and lifetime model
 
 ```txt
 source file
@@ -155,7 +97,6 @@ source file
   -> executable
   -> runtime objects and lifetimes
 ```
-</div>
 
 Explain the model with concrete objects, symbols, expressions, values, storage, ownership, and lifetime where relevant.
 
@@ -163,13 +104,7 @@ Explain the model with concrete objects, symbols, expressions, values, storage, 
 
 Separate real project structure, documentation structure, conceptual snippets, reusable templates, and final mini project structure. Real paths must exist. Nonexistent examples must use `Snippet:` or `Template:`.
 
-<div class="macos-code-window">
-  <div class="macos-code-titlebar">
-    <span class="macos-code-dot macos-code-dot-red"></span>
-    <span class="macos-code-dot macos-code-dot-yellow"></span>
-    <span class="macos-code-dot macos-code-dot-green"></span>
-    <span class="macos-code-title">Structure</span>
-  </div>
+**Structure:**
 
 ```txt
 src/
@@ -177,26 +112,18 @@ src/
 tests/
   CMakeLists.txt
 ```
-</div>
 
 ## 9. Build, Run, and Debug Methods
 
 State the expected toolchain environment, target names, entry points, validation commands, and failure-diagnosis methods.
 
-<div class="macos-code-window">
-  <div class="macos-code-titlebar">
-    <span class="macos-code-dot macos-code-dot-red"></span>
-    <span class="macos-code-dot macos-code-dot-yellow"></span>
-    <span class="macos-code-dot macos-code-dot-green"></span>
-    <span class="macos-code-title">Terminal</span>
-  </div>
+**Terminal:**
 
 ```bash
 cmake --preset clion-msvc-debug
 cmake --build --preset clion-msvc-debug
 ctest --preset clion-msvc-debug
 ```
-</div>
 
 ## 10. Section-Based Teaching and Practice
 
@@ -228,13 +155,7 @@ Track concrete types, expressions, declarations, definitions, symbols, objects, 
 
 **Example code:**
 
-<div class="macos-code-window">
-  <div class="macos-code-titlebar">
-    <span class="macos-code-dot macos-code-dot-red"></span>
-    <span class="macos-code-dot macos-code-dot-yellow"></span>
-    <span class="macos-code-dot macos-code-dot-green"></span>
-    <span class="macos-code-title">Snippet: replace with the actual concept</span>
-  </div>
+**Snippet:** replace with the actual concept
 
 ```cpp
 #include <iostream>
@@ -244,7 +165,6 @@ int main() {
     std::cout << value << '\n';
 }
 ```
-</div>
 
 **Line-by-line explanation:**
 
@@ -322,20 +242,13 @@ State what the project demonstrates and which chapter mechanisms it integrates.
 
 Use real paths only after verifying them. Otherwise use `Template:`.
 
-<div class="macos-code-window">
-  <div class="macos-code-titlebar">
-    <span class="macos-code-dot macos-code-dot-red"></span>
-    <span class="macos-code-dot macos-code-dot-yellow"></span>
-    <span class="macos-code-dot macos-code-dot-green"></span>
-    <span class="macos-code-title">Template: final mini project structure</span>
-  </div>
+**Template:** final mini project structure
 
 ```txt
 examples/
   chapter-n-topic/
     main.cpp
 ```
-</div>
 
 ### Complete Code
 

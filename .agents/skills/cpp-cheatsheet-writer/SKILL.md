@@ -20,7 +20,7 @@ This is an instruction-only skill. Do not clean the project, reconfigure CMake, 
 - Use `assets/comparison-table-template.md` for mechanism comparisons.
 - Use `assets/error-table-template.md` for diagnosis tables.
 - Use `assets/minimal-code-template.md` for compact safe patterns.
-- Use `assets/macos-code-window-template.md` for every major code, command, output, and error example.
+- Use `assets/plain-code-block-template.md` for every major code, command, output, and error example.
 
 ## Workflow
 
@@ -86,15 +86,14 @@ Do not turn cheatsheets into tutorials.
 Do not add final mini projects unless the user explicitly requests one.
 Do not import the full chapter-guide structure, section-by-section teaching contract, code artifact index, or final mini project.
 
-## Mandatory macOS-Style Code Windows
+## Mandatory Plain Markdown Code Blocks
 
-- Wrap every major C++ example, CMake example, terminal command, expected output, compiler diagnostic, linker diagnostic, and sanitizer output with the HTML title-bar pattern from `assets/macos-code-window-template.md`.
-- Place a normal fenced Markdown code block immediately after the title bar.
-- Never place real source code inside raw HTML `<pre><code>`.
-- Show red, yellow, and green dots and a real verified path, `Snippet:`, `Template:`, `Terminal`, `Output`, or `Error`.
-- Use appropriate fences: `cpp`, `cmake`, `bash`, `json`, `txt`, `md`, or `yaml`.
-- Keep decoration outside the fenced source.
-- For standalone rendering, include all required CSS selectors listed in the template and checklist.
+- Use plain Markdown fenced code blocks for every major C++ example, CMake example, terminal command, expected output, compiler diagnostic, linker diagnostic, sanitizer output, configuration example, JSON, YAML, Markdown, and text model example.
+- Place a short normal Markdown label immediately before each fenced block.
+- Use real verified paths for real files; use `Snippet:`, `Template:`, `Terminal:`, `Output:`, or `Error:` for conceptual examples, reusable patterns, commands, expected output, and diagnostics.
+- Use only a fence language identifier on the opening fence. Do not add fence attributes.
+- Use appropriate fences: `cpp`, `cmake`, `bash`, `json`, `yaml`, `txt`, or `md`.
+- Do not use custom HTML presentation wrappers, colored-dot decorations, custom CSS presentation requirements, or raw HTML `<pre><code>`.
 
 ## Guide and Cheatsheet Separation
 
@@ -113,7 +112,8 @@ Hard-fail delivery when:
 - Error entries omit the wrong code, category, violated rule, cause, correction, or recognition method.
 - Compile-time, link-time, runtime, lifetime, ownership, or toolchain claims are conflated.
 - A real-looking path does not exist.
-- A code window lacks the required title bar, fenced block, dots, language identifier, or self-contained CSS.
+- A major code, command, output, diagnostic, configuration, or text block lacks a short Markdown label, a plain fenced block, or the correct language identifier.
+- A major block uses custom HTML presentation wrappers, colored-dot decorations, custom CSS presentation requirements, raw HTML `<pre><code>`, or fence attributes.
 - Source code, source comments, cheatsheet prose, headings, section names, table headers, examples, templates, references, or final responses contain Chinese characters.
 - Version-sensitive claims lack authoritative support or `Verification Needed`.
 - Validation was not run but the final response claims it passed.
@@ -127,4 +127,4 @@ Report:
 - Manual verification items and `Verification Needed` claims.
 - Validation commands and actual results.
 - An evidence-based self-check table with `PASS`, `FAIL`, or `UNKNOWN`.
-- Whether all code blocks follow the HTML title-bar plus fenced-code-block rule.
+- Whether all code blocks follow the plain fenced-code-block rule.

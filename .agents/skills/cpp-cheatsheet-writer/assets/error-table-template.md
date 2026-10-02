@@ -8,13 +8,7 @@ Use this table to connect diagnostics to violated rules and corrections.
 
 ## Example Error Entry
 
-<div class="macos-code-window">
-  <div class="macos-code-titlebar">
-    <span class="macos-code-dot macos-code-dot-red"></span>
-    <span class="macos-code-dot macos-code-dot-yellow"></span>
-    <span class="macos-code-dot macos-code-dot-green"></span>
-    <span class="macos-code-title">Snippet: invalid assignment to const object</span>
-  </div>
+**Snippet:** invalid assignment to const object
 
 ```cpp
 int main() {
@@ -22,17 +16,9 @@ int main() {
     value = 7;
 }
 ```
-</div>
 
-<div class="macos-code-window">
-  <div class="macos-code-titlebar">
-    <span class="macos-code-dot macos-code-dot-red"></span>
-    <span class="macos-code-dot macos-code-dot-yellow"></span>
-    <span class="macos-code-dot macos-code-dot-green"></span>
-    <span class="macos-code-title">Error: compiler</span>
-  </div>
+**Error:** compiler
 
 ```txt
 error C3892: 'value': you cannot assign to a variable that is const
 ```
-</div>

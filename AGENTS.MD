@@ -26,8 +26,8 @@ Use official documentation and authoritative references first:
 
 Do not rely only on model memory for C++ standards, compiler behavior, CMake behavior, library APIs, testing tools, package managers, frameworks, or career/project direction.
 
-Generated code examples must use the mandatory macOS-style title bar followed by Markdown fenced code blocks.
-Do not put source code inside raw HTML `<pre><code>` blocks.
+Generated code examples, commands, outputs, diagnostics, and configuration examples must use plain Markdown fenced code blocks with a short Markdown label before each block.
+Do not wrap code examples in custom HTML presentation wrappers, custom CSS presentation rules, or raw HTML `<pre><code>` blocks.
 
 Code, identifiers, filenames, commands, compiler flags, API names, raw errors, terminal output, and code comments must be English.
 Source-code blocks and source-code comments must not contain Chinese characters.
